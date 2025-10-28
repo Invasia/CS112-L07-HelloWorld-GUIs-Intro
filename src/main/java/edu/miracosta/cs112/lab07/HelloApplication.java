@@ -58,3 +58,9 @@ public class HelloApplication extends Application implements EventHandler<Action
         }
     }
 }
+
+/*
+Temporary added message
+So we experienced IntelliJ unable to authenticate my GitHub account
+this was because on my GitHub settings my email was set to private
+ */
